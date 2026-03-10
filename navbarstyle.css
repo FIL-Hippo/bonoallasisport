@@ -1,0 +1,45 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.navbar {
+  background-color: #000000;
+  padding: 15px 0;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 8px 14px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.navbar a:hover {
+  background-color: #b2ea0b;
+}
+
+.hero-image video {
+  width: 100%;
+  max-height: 75vh;
+  object-fit: cover;
+  border-radius: 22px;
+}
+
+.hero-image video {
+  width: 100%;
+  max-height: 75vh;
+  object-fit: cover;
+  border-radius: 22px;
+}

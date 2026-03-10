@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Iscrizioni • Sisport</title>
+
+    <link rel="stylesheet" href="navbarstyle.css" />
+
+    <style>
+      body {
+        background-color: #ffffff;
+        color: #111;
+        line-height: 1.7;
+      }
+
+      main {
+        padding: 90px 10%;
+        max-width: 1300px;
+        margin: auto;
+      }
+
+      .page-title {
+        font-size: 46px;
+        margin-bottom: 20px;
+      }
+
+      .subtitle {
+        font-size: 18px;
+        max-width: 750px;
+        margin-bottom: 70px;
+        color: #444;
+      }
+
+      .steps {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 35px;
+        margin-bottom: 90px;
+      }
+
+      .step-box {
+        background: #737373;
+        padding: 35px;
+        border-radius: 18px;
+        box-shadow: 0 8px 22px rgba(0, 0, 0, 0.06);
+      }
+
+      .step-box h3 {
+        margin-bottom: 10px;
+      }
+
+      .info-section {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 60px;
+        align-items: center;
+        margin-bottom: 100px;
+      }
+
+      .info-section img {
+        width: 100%;
+        border-radius: 20px;
+      }
+
+      .info-section h2 {
+        font-size: 34px;
+        margin-bottom: 18px;
+      }
+
+      .contact-box {
+        background: black;
+        color: white;
+        padding: 70px;
+        border-radius: 26px;
+        text-align: center;
+      }
+
+      .contact-box h2 {
+        font-size: 36px;
+        margin-bottom: 15px;
+      }
+
+      @media (max-width: 900px) {
+        .steps {
+          grid-template-columns: 1fr;
+        }
+
+        .info-section {
+          grid-template-columns: 1fr;
+        }
+
+        .page-title {
+          font-size: 36px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <nav class="navbar">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="ilnostrosport.html">Il nostro sport</a></li>
+        <li><a href="ilnostrocampione.html">Il nostro campione</a></li>
+        <li><a href="iscrizioni.html">Iscrizioni</a></li>
+        <li><a href="comandiextra.html">Comandi Extrascolastici</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <h1 class="page-title">Iscrizioni</h1>
+      <p class="subtitle">
+        Vuoi entrare a far parte di Sisport Tennis? Qui trovi i passaggi
+        principali per iscriverti e iniziare ad allenarti.
+      </p>
+
+      <div class="steps">
+        <div class="step-box">
+          <h3>1. Informarsi</h3>
+          <p>
+            Consulta le attività disponibili e scegli il corso più adatto in
+            base all’età e al livello.
+          </p>
+        </div>
+
+        <div class="step-box">
+          <h3>2. Contatto</h3>
+          <p>
+            Puoi venire direttamente in sede oppure chiedere informazioni
+            tramite telefono o email.
+          </p>
+        </div>
+
+        <div class="step-box">
+          <h3>3. Prova sul campo</h3>
+          <p>
+            Prima dell’iscrizione definitiva è possibile fare una lezione di
+            prova per valutare il livello.
+          </p>
+        </div>
+      </div>
+
+      <div class="info-section">
+        <div>
+          <h2>Chi può iscriversi</h2>
+          <p>
+            I corsi sono aperti a bambini, ragazzi e adulti. Sono presenti
+            gruppi per principianti e per chi ha già esperienza nel tennis.
+          </p>
+        </div>
+
+        <img src="FOTO/batti_cinque.jpg" alt="Ragazzi che si danno il 5" />
+      </div>
+
+      <div class="contact-box">
+        <h2>Inizia il tuo percorso</h2>
+        <p>
+          contattaci al numero +39 331 435 4742 oppure ci trovi su instagram
+          come @fed.bono
+        </p>
+      </div>
+    </main>
+  </body>
+</html>

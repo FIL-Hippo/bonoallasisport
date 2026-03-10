@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Il nostro campione • Sisport</title>
+
+    <link rel="stylesheet" href="navbarstyle.css" />
+
+    <style>
+      body {
+        background-color: #ffffff;
+        color: #111;
+      }
+
+      section {
+        padding: 90px 10%;
+      }
+
+      .hero {
+        background: linear-gradient(to right, #000, #222);
+        color: white;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 60px;
+        align-items: center;
+      }
+
+      .hero img {
+        width: 100%;
+        border-radius: 26px;
+        object-fit: cover;
+      }
+
+      .hero h1 {
+        font-size: 54px;
+        margin-bottom: 14px;
+      }
+
+      .hero p {
+        font-size: 20px;
+        line-height: 1.6;
+      }
+
+      .stats {
+        background: #f6f6f6;
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 30px;
+        text-align: center;
+      }
+
+      .stat-box {
+        background: white;
+        padding: 32px;
+        border-radius: 20px;
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.07);
+      }
+
+      .stat-box h3 {
+        font-size: 34px;
+      }
+
+      .bio {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 60px;
+        align-items: center;
+      }
+
+      .bio img {
+        width: 100%;
+        border-radius: 22px;
+      }
+
+      .gallery {
+        background: #111;
+        color: white;
+      }
+
+      .gallery h2 {
+        text-align: center;
+        font-size: 42px;
+        margin-bottom: 50px;
+      }
+
+      .gallery-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 25px;
+      }
+
+      .gallery-grid img {
+        width: 100%;
+        height: 320px;
+        object-fit: cover;
+        border-radius: 20px;
+      }
+
+      .quote {
+        background: #000;
+        color: white;
+        text-align: center;
+        padding: 110px 12%;
+      }
+
+      .quote p {
+        font-size: 28px;
+        font-style: italic;
+      }
+
+      .funfacts {
+        background: #f6f6f6;
+      }
+
+      .funfacts h2 {
+        margin-bottom: 40px;
+      }
+
+      .fun-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 30px;
+      }
+
+      .fun-box {
+        background: white;
+        padding: 28px;
+        border-radius: 18px;
+        box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+      }
+
+      @media (max-width: 900px) {
+        .hero,
+        .bio {
+          grid-template-columns: 1fr;
+        }
+
+        .stats {
+          grid-template-columns: 1fr 1fr;
+        }
+
+        .hero h1 {
+          font-size: 40px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <nav class="navbar">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="ilnostrosport.html">Il nostro sport</a></li>
+        <li><a href="ilnostrocampione.html">Il nostro campione</a></li>
+        <li><a href="iscrizioni.html">Iscrizioni</a></li>
+        <li><a href="comandiextra.html">Comandi Extrascolastici</a></li>
+      </ul>
+    </nav>
+
+    <section class="hero">
+      <div>
+        <h1>Federico Bono</h1>
+        <p>
+          Federico Bono è IL Giocatore piu' forte della Sisport. Sempre nel
+          prime e super concentrato mentre espone la sua arte. Ha uno stile
+          tutto suo e riesce spesso a spiazzare gli avversari con le sue battute
+          (burle) assai assurde.
+        </p>
+      </div>
+
+      <img
+        src="FOTO/Bono_alla_Sisport_(quella vera).jpeg"
+        alt="Un esemplare di Campione che batte"
+      />
+    </section>
+
+    <section class="stats">
+      <div class="stat-box">
+        <h3>15</h3>
+        <p>Anni</p>
+      </div>
+
+      <div class="stat-box">
+        <h3>∞</h3>
+        <p>Livello</p>
+      </div>
+
+      <div class="stat-box">
+        <h3>22/10</h3>
+        <p>Compleanno</p>
+      </div>
+
+      <div class="stat-box">
+        <h3>Flash</h3>
+        <p>Eroe preferito</p>
+      </div>
+    </section>
+
+    <section class="bio">
+      <img src="FOTO/bonochetira.jpeg" alt="Federico Bono che batte a tennis" />
+
+      <div>
+        <h2>Chi è davvero Bono</h2>
+        <p>
+          Nato il 22 ottobre 2010, Federico Bono gioca a tennis da tantissimo
+          tempo. È conosciuto per il suo carattere chill e per il modo rilassato
+          con cui perde le partite, anche quando la tensione è alta. Non ha un
+          colpo preferito. Perché perfetto e' troppo riduttivo per le sue
+          abilita'. Tecnica, testa e costanza fanno di lui uno dei giocatori più
+          solidi e nel prime del gruppo.
+        </p>
+      </div>
+    </section>
+
+    <section class="gallery">
+      <h2>Foto e momenti</h2>
+
+      <div class="gallery-grid">
+        <img src="FOTO/Bono_V.jpeg" alt="Bono in montagna che fa la V" />
+        <img src="FOTO/Bono_senza_occhiali.jpeg" alt="Bono senza occhiali" />
+        <img
+          src="FOTO/Bono_alla_Sisport_(quella vera).jpeg"
+          alt="Bono in partita"
+        />
+        <img src="FOTO/Supre_Bono.jpeg" alt="Bono con maschera Flash" />
+      </div>
+    </section>
+
+    <section class="quote">
+      <p>
+        “Mi hanno insegnato a seguire le mie passioni ed infatti sono
+        disoccupato.”
+      </p>
+      <p>-Federico Bono</p>
+    </section>
+
+    <section class="funfacts">
+      <h2>Curiosità su Federico</h2>
+
+      <div class="fun-grid">
+        <div class="fun-box">
+          <h3>Barchette di carta</h3>
+          <p>
+            Ogni foglio che trova diventa una barchetta di carta (anche i fogli
+            dei canti in chiesa). È praticamente automatico, anzi, un istinto.
+          </p>
+        </div>
+
+        <div class="fun-box">
+          <h3>Collezionista</h3>
+          <p>
+            Sta cercando di completare tutta la collezione degli omnibus di
+            Invincible, quei fumetti enormi che occupano mezza libreria.
+          </p>
+        </div>
+
+        <div class="fun-box">
+          <h3>Il sonno vince</h3>
+          <p>
+            Una volta doveva uscire con il suo gruppo di amici ma e' rimasto
+            addormentato nonostante siano venuti a bussarli sotto casa
+          </p>
+        </div>
+
+        <div class="fun-box">
+          <h3>Senza occhiali</h3>
+          <p>
+            Senza occhiali è irriconoscibile. Sembra un cinese, nonostante la
+            sua genetica 100% Italiana
+          </p>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>

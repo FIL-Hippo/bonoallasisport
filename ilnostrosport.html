@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Il nostro sport • Sisport</title>
+
+    <link rel="stylesheet" href="navbarstyle.css" />
+
+    <style>
+      body {
+        background-color: #ffffff;
+        color: #111;
+        line-height: 1.7;
+      }
+
+      main {
+        padding: 90px 10%;
+        max-width: 1300px;
+        margin: auto;
+      }
+
+      .page-title {
+        font-size: 46px;
+        margin-bottom: 40px;
+      }
+
+      .section {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 60px;
+        align-items: center;
+        margin-bottom: 100px;
+      }
+
+      .section img {
+        width: 100%;
+        border-radius: 20px;
+      }
+
+      .section h2 {
+        font-size: 34px;
+        margin-bottom: 18px;
+      }
+
+      .section p {
+        font-size: 17px;
+      }
+
+      .highlight {
+        background:#737373;
+        padding: 70px;
+        border-radius: 26px;
+        margin-bottom: 100px;
+      }
+
+      .highlight h2 {
+        font-size: 34px;
+        margin-bottom: 18px;
+      }
+
+      .skills-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 30px;
+        margin-top: 40px;
+      }
+
+      .skill-box {
+        background: white;
+        padding: 30px;
+        border-radius: 18px;
+        box-shadow: 0 8px 22px rgba(0, 0, 0, 0.06);
+        text-align: center;
+      }
+
+      .skill-box h3 {
+        margin-bottom: 10px;
+      }
+
+      @media (max-width: 900px) {
+        .section {
+          grid-template-columns: 1fr;
+        }
+
+        .skills-grid {
+          grid-template-columns: 1fr 1fr;
+        }
+
+        .page-title {
+          font-size: 36px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <nav class="navbar">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="ilnostrosport.html">Il nostro sport</a></li>
+        <li><a href="ilnostrocampione.html">Il nostro campione</a></li>
+        <li><a href="iscrizioni.html">Iscrizioni</a></li>
+        <li><a href="comandiextra.html">Comandi Extrascolastici</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <h1 class="page-title">Il nostro sport</h1>
+
+      <div class="section">
+        <div>
+          <h2>Cos'è il tennis</h2>
+          <p>
+            Il tennis è uno sport che unisce velocità, tecnica e concentrazione.
+            Ogni punto richiede attenzione, coordinazione e strategia. A Sisport
+            viene insegnato in modo graduale, partendo dalle basi fino ai colpi
+            più avanzati.
+          </p>
+        </div>
+
+        <img src="FOTO/tipo_che_tira.jpg" alt="Tipo che tira" />
+      </div>
+
+      <div class="section">
+        <img src="FOTO/tipo_che_lancia_in_aria.jpg" alt="Tipo che gioca " />
+
+        <div>
+          <h2>Come ci si allena</h2>
+          <p>
+            Gli allenamenti comprendono esercizi di movimento, controllo della
+            palla e partite guidate. L’obiettivo è migliorare divertendosi,
+            senza perdere lo spirito sportivo.
+          </p>
+        </div>
+      </div>
+
+      <div class="highlight">
+        <h2>Cosa si impara giocando a tennis</h2>
+
+        <div class="skills-grid">
+          <div class="skill-box">
+            <h3>Resistenza</h3>
+            <p>Allenare il corpo durante scambi intensi.</p>
+          </div>
+
+          <div class="skill-box">
+            <h3>Precisione</h3>
+            <p>Controllare colpi e direzioni.</p>
+          </div>
+
+          <div class="skill-box">
+            <h3>Concentrazione</h3>
+            <p>Restare lucidi in ogni punto.</p>
+          </div>
+
+          <div class="skill-box">
+            <h3>Fair Play</h3>
+            <p>Rispetto e spirito sportivo.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="section">
+        <div>
+          <h2>Perché il tennis è speciale</h2>
+          <p>
+            È uno sport che può essere praticato a tutte le età, migliora la
+            forma fisica e aiuta a sviluppare sicurezza in sé stessi. A Sisport
+            è visto come un percorso di crescita personale.
+          </p>
+        </div>
+
+        <img src="FOTO/foto_estetica.jpg" alt="Foto esetica con palla da tennis" />
+      </div>
+    </main>
+  </body>
+</html>

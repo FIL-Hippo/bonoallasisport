@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sisport Tennis</title>
+
+    <link rel="stylesheet" href="navbarstyle.css" />
+
+    <style>
+      body {
+        background-color: #ffffff;
+        color: #111;
+      }
+
+      .hero {
+        height: 85vh;
+        background-color: #737373;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+        padding-left: 8%;
+        padding-right: 8%;
+        gap: 60px;
+      }
+
+      .hero-content {
+        color: black;
+        max-width: 600px;
+      }
+
+      .hero-content h1 {
+        font-size: 60px;
+        margin-bottom: 15px;
+        letter-spacing: 2px;
+      }
+
+      .hero-content p {
+        font-size: 20px;
+        line-height: 1.6;
+      }
+
+      .hero-image img {
+        width: 100%;
+        max-height: 75vh;
+        object-fit: cover;
+        border-radius: 22px;
+      }
+
+      section {
+        padding: 90px 10%;
+      }
+
+      .intro {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 60px;
+        align-items: center;
+      }
+
+      .intro img {
+        width: 100%;
+        border-radius: 18px;
+      }
+
+      .intro h2 {
+        font-size: 38px;
+        margin-bottom: 20px;
+      }
+
+      .values {
+        background-color:#737373;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 40px;
+        text-align: center;
+      }
+
+      .value-box {
+        padding: 40px;
+        border-radius: 20px;
+        background: white;
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+      }
+
+      .value-box h3 {
+        font-size: 24px;
+        margin-bottom: 10px;
+      }
+
+      .courts {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 60px;
+        align-items: center;
+      }
+
+      .courts img {
+        width: 100%;
+        border-radius: 18px;
+      }
+
+      .closing {
+        text-align: center;
+        background-color: black;
+        color: white;
+      }
+
+      .closing h2 {
+        font-size: 42px;
+      }
+
+      @media (max-width: 900px) {
+        .hero {
+          grid-template-columns: 1fr;
+          height: auto;
+          padding: 80px 6%;
+        }
+
+        .hero-image img {
+          max-height: none;
+        }
+
+        .intro,
+        .courts,
+        .values {
+          grid-template-columns: 1fr;
+        }
+
+        .hero-content h1 {
+          font-size: 42px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <nav class="navbar">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="ilnostrosport.html">Il nostro sport</a></li>
+        <li><a href="ilnostrocampione.html">Il nostro campione</a></li>
+        <li><a href="iscrizioni.html">Iscrizioni</a></li>
+        <li><a href="comandiextra.html">Comandi Extrascolastici</a></li>
+      </ul>
+    </nav>
+
+    <section class="hero">
+      <div class="hero-content">
+        <h1>SISPORT TENNIS</h1>
+        <p>
+          Dove nasce la passione per il gioco.<br />
+          Tecnica, energia e movimento in un ambiente moderno.
+        </p>
+      </div>
+
+      <div class="hero-image">
+        <video autoplay muted loop playsinline>
+          <source src="Video/Bono_che_batte.mp4" type="video/mp4" />
+        </video>
+      </div>
+    </section>
+
+    <section class="intro">
+      <div>
+        <h2>Il tennis è più di uno sport</h2>
+        <p>
+          A Sisport il tennis è intensità, concentrazione e divertimento. Ogni
+          allenamento è pensato per far crescere la tecnica e l’amore per il
+          campo.
+        </p>
+      </div>
+
+      <img src="FOTO/tipa_che_gioca_a_tennis.jpg" alt="Allenamento" />
+    </section>
+
+    <section class="values">
+      <div class="value-box">
+        <h3>Velocità</h3>
+        <p>Scambi rapidi, riflessi pronti e continui miglioramenti.</p>
+      </div>
+
+      <div class="value-box">
+        <h3>Tecnica</h3>
+        <p>Ogni colpo è curato nei dettagli.</p>
+      </div>
+
+      <div class="value-box">
+        <h3>Passione</h3>
+        <p>Il motore che spinge ogni allenamento.</p>
+      </div>
+    </section>
+
+    <section class="courts">
+      <img src="FOTO/campo_da_tennis_moderno.jpg" alt="Campo da tennis figo" />
+
+      <div>
+        <h2>Spazi moderni per allenarsi</h2>
+        <p>
+          Campi curati, strutture funzionali e ambienti progettati per vivere il
+          tennis al massimo livello.
+        </p>
+      </div>
+    </section>
+
+    <section class="closing">
+      <h2>Il punto di partenza per ogni tennista.</h2>
+    </section>
+  </body>
+</html>

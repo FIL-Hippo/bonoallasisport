@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Codice Extrascolastico • Sisport</title>
+
+    <link rel="stylesheet" href="navbarstyle.css" />
+
+    <style>
+      body {
+        background-color: #ffffff;
+        color: #111;
+        line-height: 1.7;
+      }
+
+      main {
+        padding: 90px 10%;
+        max-width: 1200px;
+        margin: auto;
+      }
+
+      h1 {
+        font-size: 42px;
+        margin-bottom: 16px;
+      }
+
+      .subtitle {
+        max-width: 750px;
+        font-size: 17px;
+        margin-bottom: 60px;
+        color: #444;
+      }
+
+      .section-block {
+        margin-bottom: 80px;
+      }
+
+      .section-block h2 {
+        font-size: 30px;
+        margin-bottom: 28px;
+      }
+
+      .card-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 28px;
+      }
+
+      .card {
+        background: #f7f7f7;
+        padding: 30px;
+        border-radius: 18px;
+        box-shadow: 0 8px 22px rgba(0, 0, 0, 0.06);
+      }
+
+      .card h3 {
+        margin-bottom: 10px;
+      }
+
+      .highlight {
+        background: #000;
+        color: white;
+        padding: 70px;
+        border-radius: 22px;
+        text-align: center;
+      }
+
+      @media (max-width: 900px) {
+        main {
+          padding: 70px 6%;
+        }
+
+        h1 {
+          font-size: 34px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <nav class="navbar">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="ilnostrosport.html">Il nostro sport</a></li>
+        <li><a href="ilnostrocampione.html">Il nostro campione</a></li>
+        <li><a href="iscrizioni.html">Iscrizioni</a></li>
+        <li><a href="comandiextra.html">Comandi Extrascolastici</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <h1>Codice Extrascolastico</h1>
+      <p class="subtitle">
+        In questa pagina spiego in modo chiaro come ho progettato e costruito il
+        sito Sisport Tennis. Qui descrivo i comandi HTML e CSS che ho usato, le
+        scelte grafiche che ho fatto e come ho cercato di rendere il sito
+        ordinato, moderno e facile da usare.
+      </p>
+
+      <div class="section-block">
+        <h2>Da dove sono partito</h2>
+
+        <div class="card-grid">
+          <div class="card">
+            <h3>Idea principale</h3>
+            <p>
+              L’obiettivo era creare un sito che desse subito l’idea di uno
+              sport dinamico come il tennis. Per questo ho scelto una homepage
+              con un banner grande, immagini evidenti e frasi brevi che
+              colpiscono.
+            </p>
+          </div>
+
+          <div class="card">
+            <h3>Organizzazione</h3>
+            <p>
+              Prima di scrivere il codice ho deciso quante pagine servivano e
+              che contenuti inserire in ognuna. La navbar è uguale ovunque per
+              rendere la navigazione semplice e per non far perdere l’utente.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-block">
+        <h2>Comandi HTML che ho usato</h2>
+
+        <div class="card-grid">
+          <div class="card">
+            <h3>Struttura base</h3>
+            <p>
+              Tutte le pagine partono con <strong>&lt;!doctype&gt;</strong> per
+              indicare che è HTML5. Poi uso <strong>&lt;html&gt;</strong>,
+              <strong>&lt;head&gt;</strong> e <strong>&lt;body&gt;</strong> per
+              separare contenuti e impostazioni.
+            </p>
+          </div>
+
+          <div class="card">
+            <h3>Sezioni</h3>
+            <p>
+              Ho diviso le pagine con <strong>&lt;section&gt;</strong> e
+              <strong>&lt;main&gt;</strong> così ogni blocco ha uno scopo
+              preciso ed è facile da leggere anche nel codice.
+            </p>
+          </div>
+
+          <div class="card">
+            <h3>Testi, immagini e video</h3>
+            <p>
+              Per i titoli uso <strong>&lt;h1&gt;</strong> e
+              <strong>&lt;h2&gt;</strong>. Le immagini sono inserite con
+              <strong>&lt;img&gt;</strong> mentre nella homepage ho usato anche
+              <strong>&lt;video&gt;</strong> con autoplay e loop.
+            </p>
+          </div>
+
+          <div class="card">
+            <h3>Link e navigazione</h3>
+            <p>
+              I collegamenti tra le pagine sono fatti con
+              <strong>&lt;a href&gt;</strong>. Tutto è dentro una lista
+              <strong>&lt;ul&gt;</strong> nella navbar per tenerla ordinata.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-block">
+        <h2>CSS e stile grafico</h2>
+
+        <div class="card-grid">
+          <div class="card">
+            <h3>Layout</h3>
+            <p>
+              Ho usato <strong>CSS Grid</strong> per il banner principale e le
+              sezioni affiancate, mentre <strong>Flexbox</strong> serve per
+              centrare la navbar.
+            </p>
+          </div>
+
+          <div class="card">
+            <h3>Colori e forme</h3>
+            <p>
+              Ho limitato la palette a pochi colori per non confondere: bianco,
+              nero e verde tennis. I bordi arrotondati sono fatti con
+              <strong>border-radius</strong> e le ombre con
+              <strong>box-shadow</strong>.
+            </p>
+          </div>
+
+          <div class="card">
+            <h3>Responsive</h3>
+            <p>
+              Con le <strong>@media queries</strong> il layout cambia su schermi
+              piccoli: le colonne diventano una sola e i testi si riducono.
+            </p>
+          </div>
+
+          <div class="card">
+            <h3>Separazione file</h3>
+            <p>
+              La navbar ha un suo CSS esterno (navbarstyle.css) così se cambio
+              qualcosa lì viene aggiornato in tutte le pagine.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-block">
+        <h2>Dove ho studiato e preso spunto</h2>
+
+        <div class="card-grid">
+          <div class="card">
+            <h3>Siti usati</h3>
+            <ul>
+              <li>W3Schools</li>
+              <li>MDN Web Docs</li>
+              <li>CSS-Tricks</li>
+              <li>YouTube tutorial HTML e CSS</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3>Immagini</h3>
+            <p>
+              Per le foto che rappresentano IL Campione sono state usate
+              ovviamente (circa) sotto il suo consenso. Nessun Federico Bono© è
+              stato maltrattato per la creazione di questo sito.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="highlight">
+        <h2>Conclusione</h2>
+        <p>
+          -Questo progetto è stato creato sottraendo ore di sonno al developer-
+        </p>
+      </div>
+    </main>
+  </body>
+</html>
